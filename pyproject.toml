@@ -27,6 +27,7 @@ logfilter = "logfilter:main"
 
 [dependency-groups]
 test = [
+	"packaging<26.4",
 	"pytest>=6,<8.5",
 ]
 
